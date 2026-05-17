@@ -1,19 +1,7 @@
 <h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Sup, welcome to my profile!</h1>
 
-I'm rustyspotted (@b), Software Engineer & Game Developer from <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Flag_of_Morocco.svg" width="15"/> <b>Rabat, Morocco</b>
-<br/> I have attained over 50,000,000+ visits from creating experiences on Roblox and managed to get 18,000+ players on a single game. </br>
-<h3>Programming Languages</h3>
-<p>
-  <img alt="Luau" src="https://img.shields.io/badge/-Luau-007ACC?style=flat-square&logo=lua&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img alt="HTML" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html&logoColor=white" />
-  <img alt="Java" src="https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white" />
-  <img alt="CSS" src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img alt="Next.js" src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-  <img alt="Node.js" src="https://img.shields.io/badge/-Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" />
-  <img alt="npm" src="https://img.shields.io/badge/-npm-CB3837?style=flat-square&logo=npm&logoColor=white" />
-</p>
+I'm rustyspotted (@b) and from <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Flag_of_Morocco.svg" width="15"/> <b>Rabat, Morocco</b>
+<br/> I have managed to get over 50,000,000+ visits from creating experiences on Roblox and managed to get 18,000+ CCU on a single game. </br>
 <h3>About where I live</h3>
 Currently, the weather is: <b> 20°C, <i>sunny</i></b></br>Today, the sun rises at <b>08:05</b> and sets at <b>19:16</b>.
 <h3>Where to find me</h3>
