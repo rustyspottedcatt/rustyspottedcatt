@@ -1,7 +1,8 @@
 <h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/></h1>
 
-I'm rustyspotted (@b) and from <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Flag_of_Morocco.svg" width="15"/> <b>Rabat, Morocco</b>
+I'm rustyspotted and from <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Flag_of_Morocco.svg" width="15"/> <b>Rabat, Morocco</b>
 <br/> I have managed to get over 50,000,000+ visits from creating experiences on Roblox and managed to get 18,000+ CCU on a single game. </br>
+<br/>I'm also a UI/UX engineer !</br>
 <h3>About where I live</h3>
 Currently, the weather is: <b> 20°C, <i>sunny</i></b></br>Today, the sun rises at <b>08:05</b> and sets at <b>19:16</b>.
 <h3>Where to find me</h3>
